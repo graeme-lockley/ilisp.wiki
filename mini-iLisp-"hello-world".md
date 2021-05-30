@@ -126,7 +126,5 @@ A handful of constraints that need to be remembered:
     ret i32 0
   }
   ```
-
-
-  
-
+- The union will be extended to accommodate the different types as they are introduced in later sections.
+- The function `print_value` is dropped into a library and linked in.
