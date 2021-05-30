@@ -10,7 +10,7 @@ This section is a simple description of `mini-iLisp` to give the reader of basic
 
 The section describes the implementation and where to find the source code.
 
-# "hello world"
+# ["hello world"](mini-iLisp-%22hello-world%22)
 
 The "hello world" `mini-iLisp` is super simple:
 
